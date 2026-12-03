@@ -156,7 +156,10 @@ TW_CUSTOM_CPU_TEMP_PATH := "/sys/class/thermal/thermal_zone29/temp"
 TW_CUSTOM_BATTERY_PATH := "/sys/devices/platform/soc/10026000.pwrap/10026000.pwrap:mt6366/mt6358-gauge/power_supply/battery/capacity"
 
 # OrangeFox Configs
-OF_MAINTAINER := Revanda
+TARGET_SCREEN_WIDTH := 1200
+TARGET_SCREEN_HEIGHT := 1920
+OF_SCREEN_W := 1200
+OF_MAINTAINER := orionGlare
 FOX_VANILLA_BUILD := 1
 FOX_VIRTUAL_AB_DEVICE := 1
 FOX_USE_TWRP_RECOVERY_IMAGE_BUILDER := 1
