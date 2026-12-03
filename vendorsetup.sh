@@ -2,7 +2,7 @@
 export LC_ALL="C"
 cd bootable/recovery
 
-for p in ../../device/infinix/XPAD/patches/*; do
+for p in ../../device/infinix/Infinix-XPAD/patches/*; do
     [ -e "$p" ] || continue
     if ! git am -3 < "$p"; then
         git am --abort 2>/dev/null || true
