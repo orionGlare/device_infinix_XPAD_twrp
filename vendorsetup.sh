@@ -1,5 +1,9 @@
 #!/usr/bin/env bash
 export LC_ALL="C"
+export TW_THEME="portrait_hdpi"
+export TARGET_SCREEN_WIDTH="1200"
+export TARGET_SCREEN_HEIGHT="1920"
+
 cd bootable/recovery
 
 for p in ../../device/infinix/Infinix-XPAD/patches/*; do
